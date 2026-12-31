@@ -1,3 +1,4 @@
+<img width="2558" height="1184" alt="preview" src="https://github.com/user-attachments/assets/338f03ee-c67a-4c93-8f42-65231035b52f" />
 # Telecom Pro — Interactive Cellular Network Planning & Simulation Tool
 
 An offline, single-file web application for **cellular network planning, RF propagation modeling, interactive signal & handover animations, capacity analysis, outage simulation, and telecom business-case evaluation**.
